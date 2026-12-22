@@ -8,7 +8,7 @@ json
       "version": "1.0.1",
       "description": "Main CareerTrack application",
       "download_url": "https://github.com/MikosBaz/careertrack-dist/releases/download/v1.0.1/CareerTrack_0.1.0_aarch64.dmg",
-│ +   "checksum": "sha256:accebd937ac39a23cc7fbe879f2336ed033de1283d1f742058d7629512463741",
+│ +   "checksum": "sha256:bc7b97a4852668e60ea1d6216717cfca22649d165123ab35495a7a9755e40016",
       "platform": "mac"
     }
   ]
