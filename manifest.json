@@ -1,23 +1,15 @@
+Contents:
 json
 {
   "plugins": [
     {
-      "id": "resume-plugin",
-      "name": "Resume Builder",
+      "id": "careertrack-app",
+      "name": "CareerTrack",
       "version": "1.0.0",
-      "description": "Resume templates and profile builder for job applications",
-      "download_url": "https://github.com/MikosBaz/careertrack-dist/releases/download/plugins/resume-plugin-1.0.0.dmg",
-      "checksum": "sha256:REPLACE_ME_LATER",
-      "platform": "universal"
-    },
-    {
-      "id": "interview-prep",
-      "name": "Interview Prep",
-      "version": "1.0.0",
-      "description": "Question bank, STAR stories, and mock interviews",
-      "download_url": "https://github.com/MikosBaz/careertrack-dist/releases/download/plugins/interview-prep-1.0.0.dmg",
-      "checksum": "sha256:REPLACE_ME_LATER",
-      "platform": "universal"
+      "description": "Main CareerTrack application",
+      "download_url": "https://github.com/MikosBaz/careertrack-dist/releases/download/v1.0.0/CareerTrack_0.1.0_aarch64.dmg",
+      "checksum": "sha256:c46f3920537128585d75cd2576b2c091be364c154539c8fecb1c4e0515b19097",
+      "platform": "mac"
     }
   ]
 }
